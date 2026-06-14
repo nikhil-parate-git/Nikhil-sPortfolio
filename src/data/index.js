@@ -31,7 +31,7 @@ export const projects = [
     title: 'Local Trade Street',
     emoji: '🏪',
     tag: 'MERN Stack · Production',
-    url: 'https://localtradestreet.com',
+    url: 'https://lts-website-a53t.vercel.app/',
     color: '#3B82F6',
     glow: 'rgba(59,130,246,0.2)',
     desc: 'Full-scale service-based business listing platform connecting local vendors with customers across multiple categories with role-based dashboards.',
